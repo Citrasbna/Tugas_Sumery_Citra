@@ -8,7 +8,138 @@
 </head>
 
 <body>
-    <h1>Version control system</h1>
-    <p>pengertian</p>   
+    <header class="navbar-container">
+        <div class="brand-logo">
+            <img src="foto/logo-psti.png" alt=""/>
+        </div>
+        <div class="upi">
+            <img src="foto/UPI-Logo-white (1).png" alt="" />
+        </div>
+        <div class="logo">Vision Control System</div>
+    </header>
+
+    <div>
+        <h1>Pengertian Vision Control System</h1>
+        <p  class="pengertian">Vision Control System (VCS) merupakan sistem yang digunakan untuk mencatat
+            setiap perubahan yang dilakukan terhadap file atau dokumen dalam  suatu proyek,
+            sehingga memungkinkan pengguna untuk kembali ke versi sebelumnya kapan pun yang
+            di perlukan. Sistem ini berguna dalam pengembangan perangkat lunak karena memungkinkanbeberapa orang 
+            untuk bekerja secara bersamaan tanpa khawatir kehilangan atau menimpa hasil kerja orang lain.
+        </p>
+
+        <div class="container-atas">
+        <div class="box-kiri">
+            <p><h3>Local Version Control System (LVCS)</h3></p>
+            <p>Sistem ini menyimpan riwayat perubahan file di komputer lokal dengan menyalin file ke folder berbeda 
+                setiap kali ada perubahan, namun cara ini rentan terjadi kesalahan seperti menimpa file yang salah.
+            </p>
+        </div>
+
+        <div class="box-tengah">
+            <p><h3>Centralized Version Control System (CVCS)</h3></p>
+            <p>Sistem ini memiliki server pusat yang menyimpan semua versi dokumen. Pengguna dapat memantau proyek
+                secara real-time, namun jika server utama rusak, seluruh tim tidak dapat bekerja. 
+            </p>
+        </div>
+
+        <div class="box-kanan">
+            <p><h3>Distributed Version Control System (DVCS)</h3></p>
+            <p>Sistem ini memungkinkan setiap pengguna memiliki salinan penuh proyek beserta riwayatnya. Jika server rusak, 
+                data dapat dipulihkan dari repositori lain. DVCS juga mendukung kolaborasi banyak tim dan lebih aman dari kehilangan data.
+            </p>
+        </div>
+
+         <div class="box-bawah">
+            <p><h3>GIT</h3></p>
+            <p>Git adalah distributed version control system yang melacak perubahan kode. Tiga kondisi utama file:
+                <ul>
+                <li>Modified: file diubah.</li>
+                <li>Staged: file siap disimpan (commit).</li>
+                <li>file tersimpan di database lokal.</li>
+                </ul>
+            </p>
+        </div>
+
+         <div class="box-bawah2">
+            <p><h3>GIT HUB</h3></p>
+            <p>Platform berbasis Git untuk menyimpan, mengatur, dan berbagi kode secara daring.
+            Fitur: kolaborasi, bug tracking, task management, dan GitHub Pages.
+            </p>
+        </div>
+    </div>
+</div>
+
+    <div>
+        <h1>Perintah Dasar Git</h1>
+        <p class="pengertian"></p>
+            <div class="git">
+            <p>Berikut perintah dalam GIT</p>
+            <ul>
+                <li>git ini = Membuat repository baru di folder lokal.</li>
+                <li>git add = Menambahkan perubahan ke staging area (siap disimpan).</li>
+                <li>git status = Menampilkan status file (berubah, siap commit, dsb).</li>
+                <li>git restore = Menghapus atau membatalkan perubahan file.</li>
+                <li>git commit -m "pesan" = Menyimpan perubahan ke database lokal.</li>
+                <li>git log = Menampilkan riwayat commit yang telah dilakukan.</li>
+                <li>git branch = Membuat atau menampilkan daftar branch.</li>
+                <li>git checkout = Pindah ke branch atau commit tertentu.</li>
+                <li>git merge = Menggabungkan branch lain ke branch aktif.</li>
+                <li>git push = Mengirim commit dari lokal ke repository GitHub.</li>
+                <li>git pull = Mengambil update dari repository GitHub ke lokal.</li>
+                <li>git fethc = Mengambil update dari repository GitHub tanpa langsung menggabungkan.</li>
+                <li>git clone = Menyalin repository dari GitHub ke komputer lokal.</li>
+            </ul>
+            </div>
+            </div>
+    
+    <div>
+
+        <div>
+        <h1>Fork</h1>
+        <p class="pengertian"></p>
+            <div class="fork">
+            <p>
+            Fork digunakan untuk menyalin repository orang lain ke akun GitHub kita.
+            Biasanya dilakukan agar kita bisa memodifikasi atau menambah fitur tanpa mengubah repository asli.
+            Langkah-langkah:</p>
+            <ul>
+                <li>Buka repository yang ingin difork, kemudian klik "Fork</li>
+                <li>Akan terbuka halaman berjudul “Create a new fork”, kemudian isi data yang diperlukan</li>
+                <li>Menambah clone jika repository telah tersalin di aku github</li>
+                <li>Tambahkah "git remote add upstream alamatRepoAsli" agar repository lokal dapat mengambil 
+                    kode terbaru daru repository asli dengan menambahkan remmote </li>
+                <li>Masukan perintas "git pull upstream</li>
+                <li>Penambahan atau perubahan biasanya dilakukan pada branch baru </li>
+                <li>Untuk berkontribusi pada repository asli, dapat dilakukan dengan pull request, 
+                caranya dengan push perubahan yang dibuat, lalu buka Salinan repo pada github 
+                kita, maka akan muncul tombol berikut, klik tombol tersebut</li>
+                <li>Saat tombol “Compare & pull request” diklik maka akan diarahkan ke halaman 
+                Open a pull request. Masukkan judul pull request dan deskripsi(optional), setelah 
+                itu silakan klik Create pull request.</li>
+            </ul>
+            </div>
+    </div>
+
+    <div>
+        <h1>GitHub Pages</h1>
+        <p class="pengertian"></p>
+            <div class="git-pages">
+            <p>
+            GitHub Pages adalah layanan gratis dari GitHub untuk mempublikasikan halaman web dari repository.
+            Langkah-langkah:</p>
+            <ul>
+                <li>Masuk ke repository GitHub.</li>
+                <li>Klik tab Settings (kanan atas).</li>
+                <li>Scroll ke bawah, cari bagian Pages</li>
+                <li>Pada Source, pilih Branch: main dan Folder: / (root) </li>
+                <li>Klik Save. </li>
+                <li>Tunggu sekitar 1–2 menit, nanti muncul link GitHub Pages </li>
+                <li>Buka link tersebut di browser untuk cek hasilnya.</li>
+            </ul>
+            </div>
+    </div>
+       
+    
 </body>
 </html>
+                                                                                                                                                                                     
